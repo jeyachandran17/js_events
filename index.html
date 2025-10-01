@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js"></script>
+</head>
+<body onload="on_load()" id="load">
+    <div class="container">
+        <h3>JavaScript Events</h3>
+        <div class="events">
+            <div class="onclick">
+                <h3>onclick</h3>
+                <button onclick="on_click()">click me</button>
+                <p id="click"></p>
+            </div>
+            <div class="onmouseover_onmouseout">
+                <h3>onmouseover & onmouseout</h3>
+                <p>What does HTML stand for?</p>
+                <p onmouseover="on_mouseover()" onmouseout="on_mouseout()" id="hover">viwe the answer hover the text</p>
+            </div>
+            <div class="onchange">
+                <h3>onchange</h3>
+                <select onchange="on_change()" id="select">
+                    <option value="">Select your favorite fruit</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Banana">Banana</option>
+                    <option value="Mango">Mango</option>
+                    <option value="Orange">Orange</option>
+                </select>
+                <p>My favorite fruit is <span id="change"></span></p>
+            </div>
+            <div class="onload"></div>
+        </div>
+    </div>
+</body>
+</html>
